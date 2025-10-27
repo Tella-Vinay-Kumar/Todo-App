@@ -1,0 +1,31 @@
+*{
+  background-color:rgb(219, 182, 237);
+}
+h1{
+  text-align: center;
+  margin-top: auto;
+}
+#list{
+  width: 300px;
+  margin: auto;
+  padding: 10px;
+  border-radius: 10px;
+}
+button{
+  margin:auto;
+  padding: 5px;
+  border-radius: 0.5rem;   
+  height:2rem;
+  width:7rem;
+  margin-top: 2rem;
+
+}
+#add-task{
+  text-align: center;
+  margin-top: 2rem;
+} 
+input{
+  height: 2rem;
+  width: 15rem;
+  border-radius: 0.5rem;
+}
